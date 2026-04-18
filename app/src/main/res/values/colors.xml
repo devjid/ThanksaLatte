@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="coffee_brown">#8B5E3C</color>
+    <color name="coffee_dark">#3E2723</color>
+    <color name="coffee_light">#D4A96A</color>
+    <color name="coffee_bg">#C49A6C</color>
+    <color name="tab_selected">#6B3F1F</color>
+    <color name="tab_unselected">#FFFFFF</color>
+    <color name="card_bg">#7B4F2E</color>
+    <color name="price_color">#5D3A1A</color>
+    <color name="add_btn">#6B3F1F</color>
+    <color name="launcher_bg">#A06839</color>
+    <color name="cta_btn">#6B3F1F</color>
+</resources>

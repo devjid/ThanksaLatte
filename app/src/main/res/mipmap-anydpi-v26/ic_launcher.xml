@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launcher_bg" />
+    <foreground>
+        <inset
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:drawable="@drawable/logo_thanks_a_latte"
+            android:insetTop="15%"
+            android:insetBottom="15%"
+            android:insetLeft="15%"
+            android:insetRight="15%" />
+    </foreground>
+</adaptive-icon>

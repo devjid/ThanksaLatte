@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Add to Cart pinned to bottom -->
+    <TextView
+        android:id="@+id/addToCartBtn"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_style"
+        android:gravity="center"
+        android:text="Add to Cart"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/addToCartBtn">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Back arrow -->
+            <TextView
+                android:id="@+id/detailBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/arrow_back"
+                android:textSize="22sp"
+                android:textColor="#3E2723"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Product image -->
+            <ImageView
+                android:id="@+id/detailImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/coffee_bg"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Name + icons row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/detailName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cappucino"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="#3E2723" />
+                    <TextView
+                        android:id="@+id/detailSub"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="with Oat Milk"
+                        android:textSize="13sp"
+                        android:textColor="#8B5E3C" />
+                </LinearLayout>
+
+                <!-- Coffee bean icon -->
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/ic_orders"
+                    android:background="#F0EAE0"
+                    android:padding="8dp"
+                    android:layout_marginEnd="8dp" />
+
+                <!-- Cup icon -->
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/ic_cart"
+                    android:background="#F0EAE0"
+                    android:padding="8dp" />
+            </LinearLayout>
+
+            <!-- Price -->
+            <TextView
+                android:id="@+id/detailPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="&#8369;90"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#3E2723"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEEEEE"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Customize section (shown for coffee) -->
+            <LinearLayout
+                android:id="@+id/coffeeCustomizeSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customize Your Drink"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Milk Options"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="8dp" />
+
+                <RadioGroup
+                    android:id="@+id/milkOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="16dp">
+                    <RadioButton android:id="@+id/milkNone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No Milk  (+₱0)" android:textSize="12sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" android:layout_marginBottom="4dp" />
+                    <RadioButton android:id="@+id/milkFresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fresh Milk  (+₱0)" android:textSize="12sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" android:layout_marginBottom="4dp" />
+                    <RadioButton android:id="@+id/milkOat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oat Milk  (+₱10)" android:textSize="12sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" android:checked="true" android:layout_marginBottom="4dp" />
+                    <RadioButton android:id="@+id/milkAlmond" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Almond Milk  (+₱15)" android:textSize="12sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </RadioGroup>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add-ons:" android:textSize="13sp" android:textStyle="bold" android:textColor="#3E2723" android:layout_marginBottom="8dp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/addonEspresso" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Extra Espresso (+₱20)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/addonChocolate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Chocolate Syrup (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/addonWhipped" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Whipped Cream (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/addonVanilla" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Vanilla Shot (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <CheckBox android:id="@+id/addonCaramel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Caramel Drizzle (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/addonHazelnut" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Hazelnut Shot (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Pastry Add-ons section -->
+            <LinearLayout
+                android:id="@+id/pastryCustomizeSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pastry Add-ons:" android:textSize="16sp" android:textStyle="bold" android:textColor="#3E2723" android:layout_marginBottom="12dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ice Cream Scoop" android:textSize="13sp" android:textStyle="bold" android:textColor="#3E2723" android:layout_marginBottom="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/iceCreamChoco" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Chocolate (+₱25)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/iceCreamVanilla" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Vanilla (+₱25)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/iceCreamMatcha" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Matcha (+₱30)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/iceCreamStrawberry" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Strawberry (+₱25)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <CheckBox android:id="@+id/iceCreamCaramel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Salted Caramel (+₱30)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/iceCreamCookies" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Cookies &amp; Cream (+₱30)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Extra Drizzle" android:textSize="13sp" android:textStyle="bold" android:textColor="#3E2723" android:layout_marginBottom="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/drizzleChoco" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Chocolate (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/drizzleCaramel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Caramel (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <CheckBox android:id="@+id/drizzleStrawberry" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Strawberry (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/drizzleHoney" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Honey (+₱15)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fruit Toppings" android:textSize="13sp" android:textStyle="bold" android:textColor="#3E2723" android:layout_marginBottom="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <CheckBox android:id="@+id/fruitStrawberry" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Strawberry (+₱20)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/fruitBlueberry" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Blueberry (+₱20)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <CheckBox android:id="@+id/fruitMango" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Mango (+₱20)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                    <CheckBox android:id="@+id/fruitKiwi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Kiwi (+₱20)" android:textSize="11sp" android:textColor="#3E2723" android:buttonTint="#6B3F1F" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Size (coffee only) -->
+            <LinearLayout
+                android:id="@+id/sizeSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Size"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="8dp" />
+
+                <RadioGroup
+                    android:id="@+id/sizeOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+                    <RadioButton
+                        android:id="@+id/sizeSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Small"
+                        android:textSize="12sp"
+                        android:textColor="#3E2723"
+                        android:buttonTint="#6B3F1F"
+                        android:layout_marginEnd="16dp" />
+                    <RadioButton
+                        android:id="@+id/sizeMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Medium (+₱10)"
+                        android:textSize="12sp"
+                        android:textColor="#3E2723"
+                        android:buttonTint="#6B3F1F"
+                        android:checked="true"
+                        android:layout_marginEnd="16dp" />
+                    <RadioButton
+                        android:id="@+id/sizeLarge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Large (+₱20)"
+                        android:textSize="12sp"
+                        android:textColor="#3E2723"
+                        android:buttonTint="#6B3F1F" />
+                </RadioGroup>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

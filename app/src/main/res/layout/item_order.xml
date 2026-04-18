@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/card_bg"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+        <TextView
+            android:id="@+id/orderIdText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ORD-123"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+        <TextView
+            android:id="@+id/orderTotalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="&#8369;90"
+            android:textStyle="bold"
+            android:textColor="#D4A96A"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/orderDateText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jan 01, 2025  12:00 PM"
+        android:textColor="#E0C9B0"
+        android:textSize="11sp"
+        android:layout_marginBottom="8dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#55FFFFFF"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/orderItemsText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cappucino x1 (Medium)"
+        android:textColor="#F0E0CC"
+        android:textSize="12sp"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Status progress row -->
+    <LinearLayout
+        android:id="@+id/statusRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView android:id="@+id/statusPending"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Pending" android:gravity="center" android:textSize="10sp"
+            android:textStyle="bold" android:padding="4dp" />
+
+        <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="0.5" />
+
+        <TextView android:id="@+id/statusPreparing"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Preparing" android:gravity="center" android:textSize="10sp"
+            android:textStyle="bold" android:padding="4dp" />
+
+        <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="0.5" />
+
+        <TextView android:id="@+id/statusReady"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Ready" android:gravity="center" android:textSize="10sp"
+            android:textStyle="bold" android:padding="4dp" />
+
+        <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="0.5" />
+
+        <TextView android:id="@+id/statusDelivered"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Delivered" android:gravity="center" android:textSize="10sp"
+            android:textStyle="bold" android:padding="4dp" />
+    </LinearLayout>
+
+</LinearLayout>

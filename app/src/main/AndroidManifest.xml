@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myapplication">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="Thanks a Latte"
+        android:theme="@style/Theme.MyApplication">
+
+        <activity
+            android:name=".LandingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" />
+        <activity android:name=".SignupActivity" />
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".OrderSuccessActivity" />
+        <activity android:name=".ThankYouActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".CartActivity" />
+        <activity android:name=".DetailActivity" />
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".OrderHistoryActivity" />
+        <activity android:name=".FavoritesActivity" />
+        <activity android:name=".SettingsActivity" />
+
+    </application>
+</manifest>

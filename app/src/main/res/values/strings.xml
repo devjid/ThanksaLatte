@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thanks a Latte</string>
+    <string name="arrow_back">&#8592;</string>
+    <string name="arrow_right">&#8594;</string>
+    <string name="not_registered">Not Registered  &#8594;  </string>
+    <string name="already_registered">Already Registered  &#8594;  </string>
+    <string name="price_90">&#8369;90</string>
+    <string name="price_50">&#8369;50</string>
+    <string name="order_success_msg">Your order was taken succesfully</string>
+    <string name="thank_you_msg">Thank You!\nBuy again.</string>
+</resources>

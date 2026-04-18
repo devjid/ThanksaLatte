@@ -1,0 +1,219 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 58720256 bytes for G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (./open/src/hotspot/os/windows/os_windows.cpp:3321), pid=12580, tid=9824
+#
+# JRE version:  (15.0.2+7) (build )
+# Java VM: OpenJDK 64-Bit Server VM (15.0.2+7-27, mixed mode, sharing, tiered, compressed oops, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: 
+
+Host: AMD Athlon Silver 7120U with Radeon Graphics   , 2 cores, 3G,  Windows 10 , 64 bit Build 26100 (10.0.26100.7920)
+Time: Tue Mar 17 23:10:37 2026 Malay Peninsula Standard Time elapsed time: 0.859234 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000195a4b609e0):  JavaThread "Unknown thread" [_thread_in_vm, id=9824, stack(0x000000583d400000,0x000000583d500000)]
+
+Stack: [0x000000583d400000,0x000000583d500000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x62ae9a]
+V  [jvm.dll+0x7817a9]
+V  [jvm.dll+0x782f03]
+V  [jvm.dll+0x783563]
+V  [jvm.dll+0x216325]
+V  [jvm.dll+0x6281d9]
+V  [jvm.dll+0x61cf55]
+V  [jvm.dll+0x2cffdd]
+V  [jvm.dll+0x2cfe42]
+V  [jvm.dll+0x2d5e1c]
+V  [jvm.dll+0x32590a]
+V  [jvm.dll+0x324fd4]
+V  [jvm.dll+0x2a6f5a]
+V  [jvm.dll+0x2a80f8]
+V  [jvm.dll+0x75e241]
+V  [jvm.dll+0x3341c4]
+V  [jvm.dll+0x73e926]
+V  [jvm.dll+0x3b7557]
+V  [jvm.dll+0x3b8fe1]
+C  [jli.dll+0x52fb]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8c48c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ff84e964ff0, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x00000195a4b8b7b0 GCTaskThread "GC Thread#0" [stack: 0x000000583d500000,0x000000583d600000] [id=13220]
+  0x00000195a4b938c0 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000583d600000,0x000000583d700000] [id=13316]
+  0x00000195a4b96190 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000583d700000,0x000000583d800000] [id=13932]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff84e157e27]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00000195a4b5c030] Heap_lock - owner thread: 0x00000195a4b609e0
+
+Heap address: 0x00000000c8200000, size: 894 MB, Compressed Oops mode: 32-bit
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 0.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+Heap:
+ garbage-first heap   total 57344K, used 0K [0x00000000c8200000, 0x0000000100000000)
+  region size 1024K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 0K, capacity 0K, committed 0K, reserved 0K
+  class space    used 0K, capacity 0K, committed 0K, reserved 0K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, OA=open archive, CA=closed archive, TAMS=top-at-mark-start (previous, next)
+
+Card table byte_map: [0x00000195a4900000,0x00000195a4ac0000] _byte_map_base: 0x00000195a42bf000
+
+Marking Bits (Prev, Next): (CMBitMap*) 0x00000195a4b8bfa0, (CMBitMap*) 0x00000195a4b8bfe0
+ Prev Bits: [0x00000195bbf50000, 0x00000195bcd48000)
+ Next Bits: [0x00000195bcd50000, 0x00000195bdb48000)
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (1 events):
+Event: 0.176 Loaded shared library C:\Users\Janica\jid\jdk-15.0.2\bin\java.dll
+
+
+Dynamic libraries:
+0x00007ff773200000 - 0x00007ff77320d000 	C:\Users\Janica\jid\jdk-15.0.2\bin\java.exe
+0x00007ff89fca0000 - 0x00007ff89ff07000 	C:\windows\SYSTEM32\ntdll.dll
+0x00007ff89e500000 - 0x00007ff89e5c9000 	C:\windows\System32\KERNEL32.DLL
+0x00007ff89c870000 - 0x00007ff89cc61000 	C:\windows\System32\KERNELBASE.dll
+0x00007ff89c720000 - 0x00007ff89c86b000 	C:\windows\System32\ucrtbase.dll
+0x00007ff892050000 - 0x00007ff892068000 	C:\Users\Janica\jid\jdk-15.0.2\bin\jli.dll
+0x00007ff89de90000 - 0x00007ff89e055000 	C:\windows\System32\USER32.dll
+0x00007ff89c580000 - 0x00007ff89c5a7000 	C:\windows\System32\win32u.dll
+0x00007ff89e6d0000 - 0x00007ff89e6fb000 	C:\windows\System32\GDI32.dll
+0x00007ff89cf30000 - 0x00007ff89d05b000 	C:\windows\System32\gdi32full.dll
+0x00007ff89cdf0000 - 0x00007ff89ce93000 	C:\windows\System32\msvcp_win.dll
+0x00007ff892030000 - 0x00007ff892049000 	C:\Users\Janica\jid\jdk-15.0.2\bin\VCRUNTIME140.dll
+0x00007ff88bd70000 - 0x00007ff88c003000 	C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b\COMCTL32.dll
+0x00007ff89dcf0000 - 0x00007ff89dd99000 	C:\windows\System32\msvcrt.dll
+0x00007ff89eee0000 - 0x00007ff89ef11000 	C:\windows\System32\IMM32.DLL
+0x00007ff892020000 - 0x00007ff89202c000 	C:\Users\Janica\jid\jdk-15.0.2\bin\vcruntime140_1.dll
+0x00007ff850860000 - 0x00007ff8508f1000 	C:\Users\Janica\jid\jdk-15.0.2\bin\msvcp140.dll
+0x00007ff84dea0000 - 0x00007ff84e9fe000 	C:\Users\Janica\jid\jdk-15.0.2\bin\server\jvm.dll
+0x00007ff89ea70000 - 0x00007ff89eb2b000 	C:\windows\System32\ADVAPI32.dll
+0x00007ff89ddd0000 - 0x00007ff89de77000 	C:\windows\System32\sechost.dll
+0x00007ff89dad0000 - 0x00007ff89dbe8000 	C:\windows\System32\RPCRT4.dll
+0x00007ff89e850000 - 0x00007ff89e858000 	C:\windows\System32\PSAPI.DLL
+0x00007ff866220000 - 0x00007ff86622a000 	C:\windows\SYSTEM32\WSOCK32.dll
+0x00007ff89ee60000 - 0x00007ff89eed4000 	C:\windows\System32\WS2_32.dll
+0x00007ff893220000 - 0x00007ff893255000 	C:\windows\SYSTEM32\WINMM.dll
+0x00007ff88f670000 - 0x00007ff88f67b000 	C:\windows\SYSTEM32\VERSION.dll
+0x00007ff89b310000 - 0x00007ff89b32b000 	C:\windows\SYSTEM32\kernel.appcore.dll
+0x00007ff865160000 - 0x00007ff86516a000 	C:\Users\Janica\jid\jdk-15.0.2\bin\jimage.dll
+0x00007ff88fbb0000 - 0x00007ff88fdf2000 	C:\windows\SYSTEM32\DBGHELP.DLL
+0x00007ff89ef20000 - 0x00007ff89f2a2000 	C:\windows\System32\combase.dll
+0x00007ff89eb30000 - 0x00007ff89ec07000 	C:\windows\System32\OLEAUT32.dll
+0x00007ff879a30000 - 0x00007ff879a6b000 	C:\windows\SYSTEM32\dbgcore.DLL
+0x00007ff89d8d0000 - 0x00007ff89d975000 	C:\windows\System32\bcryptPrimitives.dll
+0x00007ff850830000 - 0x00007ff850855000 	C:\Users\Janica\jid\jdk-15.0.2\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\Janica\jid\jdk-15.0.2\bin;C:\windows\SYSTEM32;C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b;C:\Users\Janica\jid\jdk-15.0.2\bin\server
+
+VM Arguments:
+java_command: <unknown>
+java_class_path (initial): <not set>
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 2                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 1                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 2                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 58720256                                  {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 937426944                                 {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5826188                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122916026                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122916026                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 937426944                              {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                                 {lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                                 {lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+PATH=C:\Users\Janica\AppData\Local\Programs\Microsoft VS Code;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Users\Janica\Documents\java\jdk-15\bin;C:\Users\Janica\Documents\Android 1\Android\gradle-7.0.2\bin;C:\Users\Janica\jid\Sdk;C:\Users\Janica\jid\gradle-7.0.2\bin;C:\Users\Janica\AppData\Local\Microsoft\WindowsApps;C:\Users\Janica\AppData\Local\Programs\Kiro\bin;C:\Users\Janica\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Janica\jid\jdk-15.0.2\bin;C:\Users\Janica\jid\Sdk;C:\Users\Janica\jid\gradle-7.0.2\bin;C:\platform-tools;c:\Users\Janica\.vscode\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts
+USERNAME=Janica
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 10 , 64 bit Build 26100 (10.0.26100.7920)
+OS uptime: 0 days 4:05 hours
+HyperV virtualization detected
+
+CPU: total 2 (initial active 2) (2 cores per cpu, 1 threads per core) family 23 model 160 stepping 0 microcode 0x8a0000b, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, vzeroupper, avx, avx2, aes, clmul, 3dnowpref, lzcnt, sse4a, tsc, tscinvbit, tscinv, bmi1, bmi2, adx, sha, fma, clflush, clflushopt
+
+Memory: 4k page, system-wide physical 3572M (154M free)
+TotalPageFile size 14324M (AvailPageFile size 50M)
+current process WorkingSet (physical memory assigned to process): 11M, peak: 11M
+current process commit charge ("private bytes"): 47M, peak: 103M
+
+vm_info: OpenJDK 64-Bit Server VM (15.0.2+7-27) for windows-amd64 JRE (15.0.2+7-27), built on Dec  7 2020 20:02:38 by "mach5one" with unknown MS VC++:1925
+
+END.
